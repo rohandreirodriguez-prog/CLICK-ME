@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  font-family: "Pacifico", "Poppins", cursive;
+  background: radial-gradient(circle at center, #ffe6f2, #ff99cc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Envelope scene */
+.envelope-scene {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.envelope {
+  position: relative;
+  width: 200px;
+  height: 120px;
+  background: #ff6699;
+  border-radius: 0 0 8px 8px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.4);
+  transition: transform 0.6s;
+}
+
+.envelope:hover {
+  transform: scale(1.05);
+}
+
+.flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: #ff80b3;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transition: transform 0.6s;
+  transform-origin: top;
+}
+
+.letter {
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  width: 80%;
+  height: 70%;
+  background: white;
+  border-radius: 8px;
+  text-align: center;
+  padding-top: 20px;
+  box-shadow: 0 0 10px rgba(255, 182, 193, 0.6);
+  color: #ff6699;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.hearts {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.heart {
+  position: absolute;
+  color: #ff99cc;
+  font-size: 20px;
+  animation: floatHearts 3s linear infinite;
+  opacity: 0;
+}
+
+@keyframes floatHearts {
+  0% { transform: translateY(0) scale(0.6); opacity: 1; }
+  100% { transform: translateY(-200px) scale(1.4); opacity: 0; }
+}
+
+/* Birthday Page */
+.birthday-container {
+  text-align: center;
+  color: #ff3385;
+  text-shadow: 0 0 20px #fff0f6, 0 0 40px #ff80bf;
+  animation: fadeIn 2s ease;
+}
+
+.birthday-text {
+  font-size: 5rem;
+  margin-bottom: 0.5rem;
+  animation: bounce 2s infinite ease-in-out;
+}
+
+.message {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #ff66a3;
+  text-shadow: 0 0 10px white;
+}
+
+/* Sparkles */
+.sparkles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.star {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: sparkle 2s infinite ease-in-out;
+}
+
+@keyframes sparkle {
+  0%, 100% { transform: scale(0.5); opacity: 0.4; }
+  50% { transform: scale(1.4); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}

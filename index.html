@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Envelope Scene -->
+  <div class="envelope-scene" id="envelopeScene">
+    <div class="envelope" id="envelope">
+      <div class="flap"></div>
+      <div class="letter">
+        <p>CLICK ME</p>
+      </div>
+    </div>
+    <div class="hearts"></div>
+  </div>
+
+  <!-- Birthday Scene -->
+  <div class="birthday-container hidden" id="birthdayContainer">
+    <audio id="birthdaySong">
+      <source src="birthday.mp3" type="audio/mpeg">
+    </audio>
+
+    <h1 class="birthday-text">🎉 Happy Birthday! 🎂</h1>
+    <p class="message">Happy Birthday, Mom!<br>
+      Thank you for being the best mom and <br>
+      Thank you for your endless love, patience, and care. 💖
+    </p>
+    <div class="sparkles"></div>
+  </div>
+
+  <!-- Sound Effects -->
+  <audio id="openSound">
+    <source src="open.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
